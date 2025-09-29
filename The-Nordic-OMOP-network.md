@@ -2,48 +2,60 @@
 
 ## Norway
 ### University of Oslo (UIO)
-Hedvig Marie Egeland Nordeng, h.m.e.nordeng@farmasi.uio.no 
-Nhung Trinh, nhung.trinh@farmasi.uio.no
-Saeed Hayati, saeed.hayati@farmasi.uio.no
+Hedvig Marie Egeland Nordeng, h.m.e.nordeng@farmasi.uio.no <br>
+Nhung Trinh, nhung.trinh@farmasi.uio.no <br>
+Saeed Hayati, saeed.hayati@farmasi.uio.no <br>
 
 ### Norwegian Institute of Public Health (NIPH)
-Anna Skog, anna.skog@fhi.no 
-Espen Enerly, espen.enerly@fhi.no 
-Kristin Oterholt Knudsen, kristin.oterhold.knudsen@fhi.no 
-Siri Larønningen, siri.laronningen@fhi.no
+Anna Skog, anna.skog@fhi.no <br>
+Espen Enerly, espen.enerly@fhi.no <br>
+Kristin Oterholt Knudsen, kristin.oterhold.knudsen@fhi.no <br>
+Siri Larønningen, siri.laronningen@fhi.no <br>
 
 ### Oslo University Hospital (OUS)
-Kai Tore Hånes, kaihaa@ous-hf.no 
-Pia Nybo Skaar, piaska@ous-hf.no 
-Tasmeia Yousaf, tasyou@ous-hf.no
-Elisabeth Ross,
-Olivier 
+Kai Tore Hånes, kaihaa@ous-hf.no <br>
+Pia Nybo Skaar, piaska@ous-hf.no <br>
+Tasmeia Yousaf, tasyou@ous-hf.no <br>
+Elisabeth Ross, <br>
+Olivier <br>
 
 ### Norwegian Center for E-health research
-Reza Baharmand, reza.baharmand@ehealthresearch.no
+Reza Baharmand, reza.baharmand@ehealthresearch.no <br>
 
 ## Sweden
-## Göteborg University 
-Fredrik Nyberg, fredrik.nyberg.2@gu.se 
-Huiqi Li, huiqi.li@gu.se
+### ## Göteborg University 
+Fredrik Nyberg, fredrik.nyberg.2@gu.se <br>
+Huiqi Li, huiqi.li@gu.se <br>
 
 
-Sweden, Karolinksa Institute Jonas Wastesson jonas.wastesson@ki.se
+### Karolinska Institute 
+Jonas Wastesson, jonas.wastesson@ki.se <br>
+
+## Finland
+### Tampere University 
+Javier Graciata Buenca javier.graciatabuenca@tuni.fi <br>
+
+THL 
+Anne Hammais, anna.hammais@thl.fi <br> 
+Gustav Klingstedt, gustav.klingstedt@thl.fi <br>
+
+### The wellbeing services county of Southwest Finland (Varha) 
+Mikael Hogerman, Mikael.hogerman@varha.fi <br>
+Pia Tajanen,  pia.tajanen@varha.fi <br> 
+Tommi Kauko, tommi.kauko@varha.fi <br>
 
 
-Portugal (Sweden contact Jonas from KI) MTG Research and Development Lab Tiago Taveira tiago.taveira@mtg.pt
+### University of Helsinki 
+Sam Padmanabhuni, sam.padmanabhuni@helsinki.fi <br>
 
+## Denmark
+### Danish Medicines Agency
+Elvira Bräuner, ELVB@dkma.dk <br>
+Martin Zahle Larsen, MZLA@dkma.dk <br>
+Susanne Bruun, SBRU@dkma.dk <br>
+Tine Iskov Kopp, TNIK@dkma.dk <br>
 
-Finland, Tampere University Javier Graciata Buenca javier.graciatabuenca@tuni.fi
-
-
-Finland, THL Anne Hammais anna.hammais@thl.fi Gustav Klingstedt gustav.klingstedt@thl.fi
-
-
-Finland, The wellbeing services county of Southwest Finland (Varha) Mikael Hogerman Mikael.hogerman@varha.fi Pia Tajanen pia.tajanen@varha.fi Tommi Kauko tommi.kauko@varha.fi
-
-
-Finland, University of Helsinki Sam Padmanabhuni sam.padmanabhuni@helsinki.fi
-
-
-Denmark, Danish Medicines Agency Charlotte Wessel Skovlund CAWS@dkma.dk Elvira Bräuner ELVB@dkma.dk Martin Zahle Larsen MZLA@dkma.dk Susanne Bruun SBRU@dkma.dk Tine Iskov Kopp TNIK@dkma.dk
+## Other countries
+## Portugal
+### (Sweden contact Jonas from KI) MTG Research and Development Lab 
+Tiago Taveira, tiago.taveira@mtg.pt
