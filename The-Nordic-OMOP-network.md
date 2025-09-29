@@ -26,7 +26,7 @@ Hai Deng, weiden@ous-hf.no <br>
 Reza Baharmand, reza.baharmand@ehealthresearch.no <br>
 
 ## Sweden
-### ## Göteborg University 
+### Göteborg University 
 Fredrik Nyberg, fredrik.nyberg.2@gu.se <br>
 Huiqi Li, huiqi.li@gu.se <br>
 
