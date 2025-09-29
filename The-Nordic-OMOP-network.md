@@ -1,4 +1,4 @@
-# Participants of the Nordic OMOP network
+# Participants in the Nordic OMOP network
 
 ## Norway
 ### University of Oslo (UIO)
@@ -35,7 +35,7 @@ Jonas Wastesson, jonas.wastesson@ki.se <br>
 ### Tampere University 
 Javier Graciata Buenca javier.graciatabuenca@tuni.fi <br>
 
-THL 
+### THL 
 Anne Hammais, anna.hammais@thl.fi <br> 
 Gustav Klingstedt, gustav.klingstedt@thl.fi <br>
 
@@ -44,9 +44,11 @@ Mikael Hogerman, Mikael.hogerman@varha.fi <br>
 Pia Tajanen,  pia.tajanen@varha.fi <br> 
 Tommi Kauko, tommi.kauko@varha.fi <br>
 
-
 ### University of Helsinki 
 Sam Padmanabhuni, sam.padmanabhuni@helsinki.fi <br>
+
+### Helsingin ja Uudenmaan sairaanhoitopiiri (HUS)
+Niklander Johanna, johanna.niklander@hus.fi <br>
 
 ## Denmark
 ### Danish Medicines Agency
@@ -54,6 +56,8 @@ Elvira Bräuner, ELVB@dkma.dk <br>
 Martin Zahle Larsen, MZLA@dkma.dk <br>
 Susanne Bruun, SBRU@dkma.dk <br>
 Tine Iskov Kopp, TNIK@dkma.dk <br>
+Oldouz Majidi, ODMA@dkma.dk <br>
+Tirdad Selfi Ala, TRSA@dkma.dk <br>
 
 ## Other countries
 ## Portugal
