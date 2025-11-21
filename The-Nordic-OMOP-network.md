@@ -9,7 +9,7 @@ Saeed Hayati, saeed.hayati@farmasi.uio.no <br>
 ### Norwegian Institute of Public Health (NIPH)
 Anna Skog, anna.skog@fhi.no <br>
 Espen Enerly, espen.enerly@fhi.no <br>
-Kristin Oterholt Knudsen, kristin.oterhold.knudsen@fhi.no <br>
+Kristin Oterholt Knudsen, kristin.oterholt.knudsen@fhi.no <br>
 Siri Larønningen, siri.laronningen@fhi.no <br>
 Mahima Venkateswaran, Mahima.Venkateswaran@fhi.no <br>
 
