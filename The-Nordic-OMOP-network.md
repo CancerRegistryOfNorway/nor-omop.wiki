@@ -82,10 +82,7 @@ Ileana Montoya Perez, iimope@utu.fi <br>
 ## Denmark
 ### Danish Medicines Agency
 Elvira Bräuner, ELVB@dkma.dk <br>
-Martin Zahle Larsen, MZLA@dkma.dk <br>
 Susanne Bruun, SBRU@dkma.dk <br>
-Tine Iskov Kopp, TNIK@dkma.dk <br>
-Oldouz Majidi, ODMA@dkma.dk <br>
 Tirdad Selfi Ala, TRSA@dkma.dk <br>
 
 ### Center for Surgical Science, Region Sjælland
