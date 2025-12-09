@@ -79,6 +79,9 @@ Marianna Niemi, marianna.niemi@hus.fi <br>
 Parisa Movahedi, parmov@utu.fi <br>
 Ileana Montoya Perez, iimope@utu.fi <br>
 
+### Tampere University Hospital IT (TAYS/PIRHA)
+Sampo Kukkurainen, sampo.kukkurainen@pirha.fi 
+
 ## Denmark
 ### Danish Medicines Agency
 Elvira Bräuner, ELVB@dkma.dk <br>
