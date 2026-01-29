@@ -1,10 +1,11 @@
-# Participants in the Nordic OMOP network
+# Participants in the Nordic-Baltic OMOP network
 
 ## Norway
 ### University of Oslo (UIO)
 Hedvig Marie Egeland Nordeng, h.m.e.nordeng@farmasi.uio.no <br>
 Nhung Trinh, nhung.trinh@farmasi.uio.no <br>
 Saeed Hayati, saeed.hayati@farmasi.uio.no <br>
+Petrica-Ioan Olteanu, p.i.olteanu@studmed.uio.no <br>
 
 ### Norwegian Institute of Public Health (NIPH)
 Anna Skog, anna.skog@fhi.no <br>
