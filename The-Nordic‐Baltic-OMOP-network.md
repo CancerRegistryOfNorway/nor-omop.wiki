@@ -74,6 +74,7 @@ Kimmo Porkka, kimmo.porkka@hus.fi <br>
 Valtteri Nieminen, valtteri.nieminen@hus.fi <br>
 Eric Fey, eric.fey@hus.fi <br>
 Marianna Niemi, marianna.niemi@hus.fi <br>
+Dimitrios Tsallos, dimitrios.tsallos@helsinki.fi <br>
 
 ### University of Turku (UTU)
 Parisa Movahedi, parmov@utu.fi <br>
