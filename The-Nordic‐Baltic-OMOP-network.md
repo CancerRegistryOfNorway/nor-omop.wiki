@@ -21,7 +21,7 @@ Elisabeth Ross, roseli@ous-hf.no <br>
 Olivier Bouissou, olibou@ous-hf.no <br>
 Hai Deng, weiden@ous-hf.no <br>
 Maria Martin Agudo (m.m.agudo@ous-research.no) <br>
-Eivind Hovig (ehovig@ous-research.no) <br>
+Eivind Hovig (ehovig@ifi.uio.no) <br>
 
 ### Norwegian Center for E-health research
 Reza Baharmand, reza.baharmand@ehealthresearch.no <br>
