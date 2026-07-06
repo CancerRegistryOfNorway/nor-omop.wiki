@@ -51,6 +51,9 @@ Fredrik Lindén, fredriklinden@hamling.io <br>
 ### SciLab DC / EFMI
 Lars Lindsköld, lars.lindskold@sfmi.se <br>
 
+### Uppsala University
+Ludvig Hult, ludvig.hult@uu.se <br>
+
 ## Finland
 ### Tampere University 
 Javier Graciata Buenca javier.graciatabuenca@tuni.fi <br>
